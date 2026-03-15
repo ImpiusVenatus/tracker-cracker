@@ -1,0 +1,14 @@
+# Gesture Control - Python dependencies
+# Use with: pip install -r requirements.txt (inside venv)
+# MediaPipe Tasks API – works with mediapipe 0.10.30+.
+# For volume on Windows: pycaw + comtypes. Brightness: screen-brightness-control (cross-platform).
+
+opencv-python>=4.8.0
+mediapipe>=0.10.30
+pyautogui>=0.9.54
+numpy>=1.24.0,<2.0.0
+screen-brightness-control>=0.21.0
+
+# Optional: Windows system volume control (skip on Linux/Mac if not needed)
+pycaw>=20230407
+comtypes>=1.2.0
